@@ -5,9 +5,9 @@
 ***
 
 ## Sujet n°7 - Dashboard as Code
-● Déployer Grafana et Prometheus
-● Créer une infrastructure de type Stack LAMP
-● Utiliser grafonnet pour industrialiser la création de Dashboard de monitoring dans grafana
+- Déployer Grafana et Prometheus
+- Créer une infrastructure de type Stack LAMP
+- Utiliser grafonnet pour industrialiser la création de Dashboard de monitoring dans grafana
 
 ***
 
